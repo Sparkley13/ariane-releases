@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ariane — de l'idée au planning, sur votre PC</title>
+<meta name="description" content="Ariane transforme vos idées en projet organisé : carte mentale, planning, Gantt, risques, budget, et Claude comme assistant. Logiciel Windows, vos données restent chez vous. Essai gratuit 14 jours.">
+<style>
+  :root { --bg:#f4efe6; --paper:#fbf8f2; --ink:#2b2620; --mute:#6f6556; --line:#e2d8c6; --accent:#2f6b4f; --accent2:#b8865b; --bad:#b03a2e; }
+  * { box-sizing:border-box }
+  body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.6 "Segoe UI", system-ui, sans-serif }
+  a { color:var(--accent) }
+  .wrap { max-width:1120px; margin:0 auto; padding:0 24px }
+  header.top { display:flex; align-items:center; justify-content:space-between; padding:18px 0 }
+  .logo { font-weight:700; font-size:22px; letter-spacing:.2px; display:flex; gap:10px; align-items:center }
+  .logo i { width:28px; height:28px; border-radius:7px; background:linear-gradient(135deg,var(--accent),var(--accent2)); display:inline-block }
+  nav a { margin-left:22px; text-decoration:none; color:var(--mute) } nav a:hover { color:var(--ink) }
+  .btn { display:inline-block; padding:12px 22px; border-radius:10px; text-decoration:none; font-weight:600; border:1px solid var(--line); background:var(--paper); color:var(--ink); cursor:pointer; font-size:16px }
+  .btn.primary { background:var(--accent); border-color:var(--accent); color:#fff } .btn.primary:hover { filter:brightness(1.08) }
+  .btn[aria-disabled=true] { opacity:.55; cursor:default }
+  .hero { display:grid; grid-template-columns:1fr 1.25fr; gap:44px; align-items:center; padding:40px 0 70px }
+  h1 { font-size:46px; line-height:1.12; margin:0 0 18px; letter-spacing:-.5px }
+  .lead { font-size:20px; color:var(--mute); margin:0 0 28px }
+  .cta { display:flex; gap:12px; flex-wrap:wrap } .small { font-size:14px; color:var(--mute); margin-top:12px }
+  .shot { border-radius:14px; border:1px solid var(--line); box-shadow:0 18px 50px #5a3e1f22; width:100%; display:block; background:var(--paper) }
+  section { padding:64px 0; border-top:1px solid var(--line) }
+  h2 { font-size:32px; margin:0 0 10px; letter-spacing:-.3px } .sub { color:var(--mute); margin:0 0 36px; max-width:720px }
+  .row { display:grid; grid-template-columns:1fr 1fr; gap:44px; align-items:center; margin:0 0 64px } .row:last-child { margin-bottom:0 }
+  .row.rev > :first-child { order:2 }
+  .row h3 { font-size:24px; margin:0 0 10px } .row ul { padding-left:20px; margin:10px 0 0 } .row li { margin:6px 0 }
+  .steps { display:grid; grid-template-columns:repeat(4,1fr); gap:18px }
+  .step { background:var(--paper); border:1px solid var(--line); border-radius:12px; padding:20px } .step b { display:block; font-size:30px; color:var(--accent2) }
+  .prices { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; align-items:stretch }
+  .price { background:var(--paper); border:1px solid var(--line); border-radius:14px; padding:28px; display:flex; flex-direction:column }
+  .price.best { border:2px solid var(--accent); position:relative } .price.best::before { content:"Le plus choisi"; position:absolute; top:-13px; left:24px; background:var(--accent); color:#fff; font-size:13px; padding:2px 10px; border-radius:20px }
+  .price h3 { margin:0 } .amount { font-size:42px; font-weight:700; margin:8px 0 0 } .amount small { font-size:16px; font-weight:400; color:var(--mute) }
+  .price ul { padding-left:20px; flex:1 } .price li { margin:6px 0 }
+  .faq details { background:var(--paper); border:1px solid var(--line); border-radius:10px; padding:14px 18px; margin:10px 0 }
+  .faq summary { cursor:pointer; font-weight:600 } .faq p { margin:10px 0 0; color:var(--mute) }
+  footer { padding:36px 0 60px; color:var(--mute); font-size:14px; border-top:1px solid var(--line) }
+  .pill { display:inline-block; background:#e5efe8; color:var(--accent); border-radius:20px; padding:3px 12px; font-size:14px; font-weight:600; margin-bottom:16px }
+  @media (max-width:900px) { .hero,.row,.prices,.steps { grid-template-columns:1fr } .row.rev > :first-child { order:0 } h1 { font-size:36px } nav { display:none } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="logo"><i></i>Ariane</div>
+    <nav><a href="#fonctions">Fonctions</a><a href="#claude">Claude</a><a href="#prix">Prix</a><a href="#faq">Questions</a></nav>
+    <a class="btn primary" href="#telecharger" data-download>Essai gratuit</a>
+  </header>
+
+  <div class="hero">
+    <div>
+      <span class="pill">Windows 10 et 11 · essai gratuit 14 jours</span>
+      <h1>De l'idée en vrac au planning qui tient la route.</h1>
+      <p class="lead">Ariane est un tableau infini où vous jetez vos idées, qui les range en arborescence, puis les transforme en tâches, planning, Gantt, risques et budget. Avec Claude comme assistant. Tout reste sur votre PC.</p>
+      <div class="cta" id="telecharger"><a class="btn primary" data-download href="https://github.com/Sparkley13/ariane-releases/releases/latest">Télécharger l'essai gratuit</a><a class="btn" href="#prix">Voir les prix</a></div>
+      <p class="small">Sans compte, sans carte bancaire. Les mises à jour s'installent toutes seules.</p>
+    </div>
+    <img class="shot" src="img/palette.png" alt="Carte d'idées d'un projet dans Ariane, avec la recherche Ctrl+K ouverte" width="1242" height="959">
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2>Comment ça marche</h2>
+    <p class="sub">Quatre temps, dans le même logiciel, sans recopier quoi que ce soit d'un outil à l'autre.</p>
+    <div class="steps">
+      <div class="step"><b>1</b><strong>Vider sa tête</strong><br>Notes, dessins, photos de tableau, documents : tout atterrit sur un canevas infini.</div>
+      <div class="step"><b>2</b><strong>Organiser</strong><br>Les idées deviennent une arborescence claire : branches, questions à trancher, tâches.</div>
+      <div class="step"><b>3</b><strong>Planifier</strong><br>Durées, personnes, dépendances : Ariane calcule les dates, le chemin critique et les risques.</div>
+      <div class="step"><b>4</b><strong>Piloter</strong><br>Avancement, budget, tableau de bord, scénarios « et si… », rapport PDF ou Word.</div>
+    </div>
+  </div>
+</section>
+
+<section id="fonctions">
+  <div class="wrap">
+    <h2>Un vrai moteur de planification, sans la complexité</h2>
+    <p class="sub">Les méthodes des grands logiciels de gestion de projet (chemin critique, PERT, simulation Monte-Carlo, valeur acquise), expliquées en français simple.</p>
+
+    <div class="row">
+      <img class="shot" src="img/ordo-avance.png" alt="Vue Ordonnancement : dates probables, probabilité de tenir l'échéance" loading="lazy">
+      <div><h3>Des dates honnêtes, avec leur probabilité</h3>
+        <p>Donnez une durée optimiste, probable et pessimiste. Ariane simule des milliers de déroulements et vous dit : « 80 % de chances de finir avant le 21 janvier ».</p>
+        <ul><li>Gantt interactif : glisser, allonger, relier les tâches à la souris</li><li>Jalons, contraintes de dates, jours fériés, congés, temps partiel</li><li>Risques ponctuels et « ce qui pèse le plus sur la date de fin »</li><li><b>« Je veux gagner 10 jours »</b> : Ariane propose les actions, dans l'ordre</li></ul></div>
+    </div>
+
+    <div class="row rev">
+      <img class="shot" src="img/scenarios.png" alt="Comparaison de scénarios dans Ariane" loading="lazy">
+      <div><h3>Scénarios « et si… »</h3>
+        <p>Et si on embauchait quelqu'un ? Et si le fournisseur avait deux semaines de retard ? Comparez les scénarios côte à côte, puis appliquez celui que vous retenez.</p>
+        <ul><li>Plan de référence figé et suivi de l'avancement réel</li><li>Budget : coût prévu, dépensé, coût final prévu, alertes de dépassement</li></ul></div>
+    </div>
+
+    <div class="row">
+      <img class="shot" src="img/dashboard.png" alt="Tableau de bord de tous les projets" loading="lazy">
+      <div><h3>Tous vos projets d'un coup d'œil</h3>
+        <p>Projets en retard, échéances proches, charge de chaque personne sur tous les projets. Rappels Windows et agenda (.ics) pour Outlook ou Google Agenda.</p>
+        <ul><li>Modèles de projets (événement, lancement, travaux, déménagement…)</li><li>Étiquettes, filtres, recherche dans tous les projets (Ctrl+K)</li><li>Capture rapide d'une idée depuis n'importe où (Ctrl+Alt+N)</li><li>Mode présentation (F5)</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="claude">
+  <div class="wrap">
+    <div class="row">
+      <div><h3 style="font-size:32px">Claude travaille directement dans vos projets</h3>
+        <p>Avec votre abonnement Claude existant (Claude Desktop), demandez simplement : « transforme ce cahier des charges en projet », « trouve les risques », « fais le point de la semaine », « construis un plan de rattrapage ». Claude lit vos cartes et vos pièces jointes, crée les tâches, les relie et lance l'analyse. Vous voyez tout s'afficher en direct, et Ctrl+Z annule.</p>
+        <p class="small">Claude est un produit d'Anthropic, vendu séparément. Ariane fonctionne entièrement sans lui.</p></div>
+      <img class="shot" src="img/modeles.png" alt="Nouveau projet depuis un modèle" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section id="prix">
+  <div class="wrap">
+    <h2>Un prix, une fois. Pas d'abonnement.</h2>
+    <p class="sub">Essayez tout pendant 14 jours. Ensuite, vos projets restent lisibles et exportables même sans licence.</p>
+    <div class="prices">
+      <div class="price"><h3>Essai</h3><div class="amount">0 € <small>14 jours</small></div>
+        <ul><li>Toutes les fonctions</li><li>Sans compte, sans carte</li><li>Ensuite : lecture et export de vos projets</li></ul>
+        <a class="btn" data-download href="https://github.com/Sparkley13/ariane-releases/releases/latest">Télécharger</a></div>
+      <div class="price best"><h3>Solo</h3><div class="amount" data-price="solo">49 € <small>une fois</small></div>
+        <ul><li>Usage personnel ou indépendant</li><li>Toutes les fonctions, projets illimités</li><li>Mises à jour incluses</li><li>2 ordinateurs</li></ul>
+        <a class="btn primary" data-buy="solo" href="#">Acheter Solo</a></div>
+      <div class="price"><h3>Pro</h3><div class="amount" data-price="pro">99 € <small>une fois, par personne</small></div>
+        <ul><li>Usage en entreprise</li><li>Toutes les fonctions, projets illimités</li><li>Mises à jour incluses</li><li>3 ordinateurs · facture au nom de la société</li></ul>
+        <a class="btn" data-buy="pro" href="#">Acheter Pro</a></div>
+    </div>
+    <p class="small">Paiement sécurisé par carte ou PayPal. La clé de licence arrive par e-mail dans la minute : collez-la dans Ariane (Ctrl+K › Licence).</p>
+  </div>
+</section>
+
+<section id="faq" class="faq">
+  <div class="wrap">
+    <h2>Questions fréquentes</h2>
+    <details><summary>Où sont stockées mes données ?</summary><p>Sur votre PC, dans Documents\Ariane, un dossier par projet. Rien n'est envoyé sur un serveur. Vous pouvez mettre ce dossier dans OneDrive ou Dropbox pour le sauvegarder.</p></details>
+    <details><summary>Windows affiche « Windows a protégé votre ordinateur ». Est-ce normal ?</summary><p>Oui, pour les logiciels récents d'éditeurs indépendants. Cliquez sur « Informations complémentaires », puis « Exécuter quand même ». L'installateur est publié sur GitHub par l'éditeur.</p></details>
+    <details><summary>Faut-il un abonnement Claude ?</summary><p>Non. Ariane fonctionne seule. Si vous avez déjà Claude Desktop, Ariane s'y branche en un clic pour que Claude puisse travailler dans vos projets.</p></details>
+    <details><summary>Que se passe-t-il après les 14 jours ?</summary><p>Vos projets restent ouverts, lisibles, exportables (PDF, Word, Excel, image) et imprimables. Seul l'enregistrement de nouvelles modifications demande une licence.</p></details>
+    <details><summary>Mac ou Linux ?</summary><p>Pas encore : Ariane est disponible pour Windows 10 et 11.</p></details>
+    <details><summary>Puis-je être remboursé ?</summary><p>Oui, sous 14 jours après l'achat, sur simple demande par e-mail.</p></details>
+  </div>
+</section>
+
+<div class="wrap">
+  <footer>© 2026 Ariane · <a href="mentions-legales.html">Mentions légales et conditions de vente</a> · <a href="mailto:" data-contact>Contact</a></footer>
+</div>
+
+<script>
+  /* À remplir quand la boutique Lemon Squeezy est ouverte : liens de paiement de chaque formule, et e-mail de contact. */
+  const SHOP = { solo: "", pro: "", contact: "" };
+  document.querySelectorAll("[data-buy]").forEach((a) => {
+    const url = SHOP[a.dataset.buy];
+    if (url) a.href = url;
+    else { a.setAttribute("aria-disabled", "true"); a.textContent = "Bientôt disponible"; a.addEventListener("click", (e) => e.preventDefault()); }
+  });
+  document.querySelectorAll("[data-contact]").forEach((a) => { if (SHOP.contact) a.href = "mailto:" + SHOP.contact; else a.remove(); });
+</script>
+</body>
+</html>
